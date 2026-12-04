@@ -1,5 +1,9 @@
 # 🏠 Prédiction de Prix Immobilier
 
+## Overview
+
+Notebooks for exploration, EDA, feature engineering, model training, 5-fold cross-validation, and evaluation; includes a planned Streamlit dashboard and a 70/15/15 train/validation/test split.
+
 Projet de régression supervisée pour estimer le prix de vente (`SalePrice`) d'un logement.
 
 ## 📊 Dataset
