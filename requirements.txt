@@ -8,7 +8,7 @@ seaborn>=0.13
 plotly>=5.18
 
 # ===== Machine Learning =====
-scikit-learn>=1.5
+scikit-learn==1.9.1
 joblib>=1.4
 
 # ===== Notebooks =====
