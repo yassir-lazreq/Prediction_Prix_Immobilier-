@@ -5,6 +5,7 @@ numpy>=1.26
 # ===== Visualisation =====
 matplotlib>=3.8
 seaborn>=0.13
+plotly>=5.18
 
 # ===== Machine Learning =====
 scikit-learn>=1.5

@@ -9,6 +9,9 @@ models/*.pkl
 models/*.joblib
 models/*.h5
 models/*.onnx
+!models/production_model.pkl
+!models/production_scaler.pkl
+!models/production_metadata.json
 
 # ===== Python =====
 __pycache__/
